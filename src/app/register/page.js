@@ -80,9 +80,9 @@ const page = () => {
             </button>
 
             <button
-              onClick={() => setRole("TRUCK_DEALER")}
+              onClick={() => setRole("DEALER")}
               className={`flex-1 py-2.5 rounded-full text-sm transition-all ${
-                role === "TRUCK_DEALER"
+                role === "DEALER"
                   ? "bg-white text-slate-900 font-semibold shadow-sm border border-slate-200"
                   : "text-slate-500 font-medium hover:text-slate-700"
               }`}
